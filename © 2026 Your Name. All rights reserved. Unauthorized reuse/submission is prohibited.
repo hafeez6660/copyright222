@@ -1,0 +1,254 @@
+Finite Element Analysis of Flush End-Plate Beam-to-Column 
+Connection with Bolt Pretension 
+This study presents a finite element analysis of a flush end-plate beam-to-column connection 
+subjected to varying bolt pretension levels. The model was developed in ANSYS Mechanical using 
+solid elements and nonlinear contact conditions. A parametric study was conducted using five bolt 
+pretension levels: 0%, 25%, 50%, 75%, and 100% of the recommended preload. The objective of 
+this study is to evaluate the influence of bolt pretension on joint behavior, including 
+load-displacement response, stress distribution, plastic strain development, and slip behavior. 
+Results show that increasing bolt pretension improves joint stiffness and reduces slip between the 
+end plate and column flange. 
+• Introduction 
+Bolted beam-to-column connections are widely used in steel structures due to ease of construction, 
+maintenance, and structural reliability. Among various connection types, flush end-plate 
+connections are commonly adopted in structural steel frames. 
+Bolt pretension plays an important role in connection performance. Higher pretension levels 
+increase frictional resistance, reduce slip, and improve stiffness. However, excessive pretension 
+may increase stress concentration in bolts and plates. 
+This study investigates the influence of bolt pretension on connection behavior using finite element 
+analysis in ANSYS. 
+• Geometry Details 
+Geometry contains following parts 
+Beam 
+Column 
+Bolt 
+Plate 
+2 
+ 
+ 
+• Material Properties 
+S355 Steel 
+Young's Modulus = 210000 MPa 
+Poisson Ratio = 0.3 
+Yield Strength = 355 MPa 
+Elastic-plastic behaviour used. 
+Bolt Material (Grade 8.8) 
+Young's Modulus = 210000 MPa 
+Poisson Ratio = 0.3 
+Yield Strength = 640 MPa 
+Ultimate Strength = 800 MPa 
+• Finite Element Model 
+Element Type 
+3D Solid elements used. 
+Refined mesh near: 
+3 
+ 
+• Bolt holes 
+• End plate 
+• Column flange 
+Coarse mesh away from connection. 
+ 
+ 
+• Contact Definitions 
+Surface-to-surface contact used. 
+Normal Behaviour: Hard Contact 
+Tangential Behaviour: Frictional 
+Friction Coefficient = 0.2 
+Contact applied between: 
+• End plate and column flange 
+• Bolt shank and hole 
+• Bolt head and plate 
+8. Boundary Conditions 
+Column base fixed. 
+Symmetry boundary condition applied to half model. 
+4 
+ 
+Displacement applied at beam tip using reference point which is 150mm in the y direction 
+Bolt Pretension Cases 
+Five pretension cases were analysed: 
+Case 00 = 0 kN 
+Case 25 = 34.3 kN 
+Case 50 = 68.6 kN 
+Case 75 = 102.9 kN 
+Case 100 = 137.2 kN 
+Case 00 
+Total Deformation 
+ 
+Von-Mises Stress 
+ 
+5 
+ 
+Strain Energy 
+Displacement in the Y- Direction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+ 
+Case 25 
+Total Displacement 
+ 
+Von-Mises Stress 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+7 
+ 
+Working Load 
+ 
+Strain Energy 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8 
+ 
+Case 50 
+Von-Mises Stress 
+ 
+Working load 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+9 
+ 
+Strain Energy 
+ 
+Total Displacement 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+ 
+Displacement in the Y Direction 
+ 
+ 
+Case 75 
+Von-Mises Stress 
+ 
+ 
+ 
+ 
+ 
+ 
+11 
+ 
+Total Displacement 
+ 
+Displacement in the Y- Direction 
+ 
+Working Load 
+ 
+12 
+ 
+Strain Energy 
+ 
+Maximum Load Visual 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+13 
+ 
+Case 100 
+Total Deformation 
+ 
+Von-Mises Stress 
+ 
+Strain Energy 
+ 
+14 
+ 
+Displacement in the Y direction 
+ 
+Working Load 
+ 
+Strain Energy 
+ 
+ 
+15 
+ 
+Load and Displacement for each case 
+ 
+ 
+Load Vs Displacement 
+ 
+ 
+The combined load-displacement curves demonstrate that increasing bolt pretension from 0% to 
+100% (0 kN to 137.2 kN) primarily enhances the initial joint stiffness and delays the onset of major 
+slip behavior rather than drastically altering the ultimate load-carrying capacity . While the peak 
+reaction force shows a marginal increase from 383 kN to 386 kN as pretension rises, the most 
+significant effect is the suppression of early movement between the end-plate and column flange 
+due to the increased frictional resistance . All cases eventually converge toward a similar plastic 
+deformation profile once the clamping force is overcome and the material yields, confirming that 
+while pretension is critical for serviceability and controlling joint rotation, the final failure 
+mechanism is largely governed by the geometric and material properties of the S355 steel beam 
+and column sections . 
+ 
+16 
+ 
+Discussion 
+Based on the parametric study conducted in ANSYS, the analysis of the five bolt pretension cases 
+(0% to 100%) reveals a consistent trend in the structural response of the flush end-plate connection. 
+Across all cases, from Case 00 (0 kN) to Case 100 (137.2 kN), the peak reaction force increases 
+marginally from 383 kN to 386 kN. This 0.8% difference in ultimate capacity indicates that while 
+higher pretension levels contribute slightly to the overall load-carrying capacity, the final failure 
+mechanism remains primarily governed by the geometric and material properties of the S355 steel 
+beam and column sections rather than the bolt tightening levels. 
+The most significant influence of bolt pretension is observed in the serviceability range, 
+specifically regarding joint stiffness and slip behavior. As pretension levels rise, the increased 
+clamping force generates higher frictional resistance between the end-plate and the column flange, 
+effectively suppressing early movement and delaying the onset of major slip. Case 100 
+demonstrates the highest initial joint stiffness, evidenced by the steepest slope in the load
+displacement curve, whereas Case 00 exhibits earlier slip behavior as the friction coefficient of 0.2 
+is overcome more easily without initial bolt tension. 
+Stress and strain energy distribution across the cases show that yielding consistently initiates near 
+the bolt holes and the connection interface. Although Case 00 starts with zero initial stress in the 
+bolts, the results for cases like Case 75 and Case 100 show higher localized Von-Mises stresses 
+early in the loading process due to the pre-applied tension. Despite these differences in early-stage 
+localized stress, all cases eventually converge toward a similar plastic deformation profile as the 
+connection reaches its ultimate state and the material enters the elastic-plastic regime. 
+Conclusion 
+The finite element analysis of the flush end-plate beam-to-column connection shows that bolt 
+pretension primarily affects the serviceability and stiffness of the joint rather than its ultimate load 
+capacity. Increasing pretension from 0% to 100% improves the initial stiffness, suppresses slip, 
+and reduces early-stage deformation due to higher clamping forces between the end plate and 
+column flange. However, the peak load capacity changes only slightly, increasing from 
+approximately 383 kN to 386 kN, indicating that ultimate failure is governed mainly by the 
+material properties and geometry of the S355 steel beam and column. Therefore, higher bolt 
+17 
+ 
+pretension enhances structural performance by providing a stiffer and more stable connection, 
+while the ultimate strength remains largely unaffected.
